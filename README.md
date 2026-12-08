@@ -42,6 +42,16 @@ Storage actors have adjustable slot counts. Use one for a cart, chest, bank, or 
 
 Stats roll through a built-in advantage and disadvantage system.
 
+### Screenshots
+
+This is a character sheet in a running game:
+
+![Mausritter character sheet in Foundry VTT](docs/screenshots/character-sheet.png)
+
+Item cards on a sheet:
+
+![Mausritter inventory and sheet in Foundry VTT](docs/screenshots/inventory.png)
+
 ### Macros
 
 Drag an item into the hotbar to make a macro, or run this command to make a macro for any item:
@@ -55,18 +65,6 @@ Create a new macro with this command for skills:
 ```
 game.mausritter.rollStatMacro();
 ```
-
-## Screenshots
-
-Capture details are in [docs/screenshots.md](docs/screenshots.md).
-
-This is a character sheet in a running game:
-
-![Mausritter character sheet in Foundry VTT](docs/screenshots/character-sheet.png)
-
-Item cards on a sheet:
-
-![Mausritter inventory and sheet in Foundry VTT](docs/screenshots/inventory.png)
 
 ## Credits and licensing
 
