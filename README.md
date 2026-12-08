@@ -1,52 +1,73 @@
-# Mausritter RPG for Foundry VTT
+<p align="center">
+  <img src="docs/icon-128.png" alt="Mausritter for Foundry VTT icon" width="128">
+</p>
 
-Foundry VTT **v14** (minimum 14.0.0, verified 14.367). This is the Apo fork of Futilrevenge's unofficial system.
+<h1 align="center">Mausritter for Foundry VTT</h1>
 
-#### This is an unofficial version of the Mausritter RPG system, which is the property of Isaac Williams & Losing Games.
-Mausritter can be purchased here: https://mausritter.com/
-```
-- The official game Weapon, Item, and Spell Icons by Isaac Williams are licensed under CC-BY.
-- The sample Rat portrait from the official book was allowed to be used with permission from Isaac Williams
-```
-# Features:
-## Styled character sheets
-Character, Creature, and NPC sheets were built to resemble the standard print sheets.
+<p align="center">Run Mausritter games in Foundry VTT with print-style sheets, draggable item cards, and compendiums.</p>
 
-Hover the gallery glyph on a character portrait to pick from the built-in mouse portraits. Click the portrait itself to use your own file.
+<p align="center">
+  <a href="https://github.com/apoapostolov/Mausritter-for-Foundry-VTT"><img src="https://img.shields.io/badge/type-Foundry%20VTT%20system-blue" alt="Foundry VTT system"></a>
+  <a href="https://github.com/apoapostolov/Mausritter-for-Foundry-VTT"><img src="https://img.shields.io/badge/Foundry-v14-blue" alt="Foundry VTT v14"></a>
+  <a href="https://github.com/apoapostolov/Mausritter-for-Foundry-VTT/releases/latest"><img src="https://img.shields.io/github/v/release/apoapostolov/Mausritter-for-Foundry-VTT" alt="Latest stable release"></a>
+  <a href="https://github.com/apoapostolov/Mausritter-for-Foundry-VTT/releases/tag/v14.0.0"><img src="https://img.shields.io/badge/last%20release-2026--09--09-blue" alt="Last release 2026-09-09"></a>
+  <a href="https://github.com/apoapostolov/Mausritter-for-Foundry-VTT/blob/main/LICENSE.txt"><img src="https://img.shields.io/badge/code%20license-MIT-blue" alt="System code licensed MIT"></a>
+</p>
 
+## About this system
 
-## Draggable & Transferrable Item Cards
-Inventory is handled through item cards, which can be moved around freely, moved between sheets, or copied with CTRL+Drag.
+This is an unofficial Mausritter system for Foundry VTT v14 (minimum 14.0.0, verified 14.367). It is the Apo fork of Futilrevenge's unofficial system. Mausritter is the property of Isaac Williams and Losing Games, and can be purchased at [mausritter.com](https://mausritter.com/).
 
-Cards are styled to resemble the official game cards, with automated rolls, usage dots, and more being included.
+![Mausritter for Foundry VTT running in a game](docs/hero.png)
 
-For usage, left click the dots to increase, and right click to decrease. You can also swap medium weapon damage between one handed and two by clicking the damage value.
+## Features
 
-## Item Compendiums
-Every Item, Weapon, Condition, and Spell from the game has been included inside of the system's compendiums.
+### Character sheets
 
-## Storage Sheets with Adjustable Dimensions
-Have a cart, chest, bank, etc that players want to store items in? Or maybe you have a treasure horde that you want to allow players to peruse through. You can create 'Storage' actors with adjustable slot counts.
+Character, Creature, and NPC sheets are based on the standard print sheets. The gallery glyph on a character portrait opens a selection of built-in mouse portraits. Click the portrait to use your own image file.
 
-## Automated Skill Rolls
-You can roll your stats using the built in advantage/disadvantage system
+### Item cards
 
-## Macro Support for Weapons, Items, and Skills
-For items, you can simply drag them into the hotbar, or use this script:
+The inventory uses item cards that can be moved freely on a sheet or between sheets, with CTRL+Drag to copy. Cards carry automated rolls and usage dots: left-click a dot to increase it and right-click to decrease it. Clicking a medium weapon's damage value swaps between one-handed and two-handed damage.
+
+### Compendiums
+
+Compendiums contain all items, weapons, conditions, and spells from the game.
+
+### Storage
+
+Storage actors have adjustable slot counts. Use one for a cart, chest, bank, or treasure hoard.
+
+### Rolls
+
+Stats roll through a built-in advantage and disadvantage system.
+
+### Macros
+
+Drag an item into the hotbar to make a macro, or run this command to make a macro for any item:
 
 ```
 game.mausritter.rollItemMacro("itemName");
 ```
-For Skills, create a new macro with this
+
+Create a new macro with this command for skills:
+
 ```
 game.mausritter.rollStatMacro();
 ```
 
-# Screenshots
-![Alt text](https://i.imgur.com/4PYBj8X.jpg "Game Example")
+## Screenshots
 
-_Mausritter ©2020 Isaac Williams & Losing Games_
+Capture details are in [docs/screenshots.md](docs/screenshots.md).
 
-# Legal note
-Images used:
-- [Icons - Flaticon](https://www.flaticon.com)
+This is a character sheet in a running game:
+
+![Mausritter character sheet in Foundry VTT](docs/screenshots/character-sheet.png)
+
+Item cards on a sheet:
+
+![Mausritter inventory and sheet in Foundry VTT](docs/screenshots/inventory.png)
+
+## Credits and licensing
+
+Mausritter is the property of Isaac Williams and Losing Games. The official game Weapon, Item, and Spell Icons by Isaac Williams are licensed CC-BY. The sample Rat portrait from the official book was allowed with permission from Isaac Williams. Other icons used in this system are from [Flaticon](https://www.flaticon.com). The system code is MIT licensed under the terms in [LICENSE.txt](https://github.com/apoapostolov/Mausritter-for-Foundry-VTT/blob/main/LICENSE.txt).
